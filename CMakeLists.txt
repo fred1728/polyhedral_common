@@ -764,6 +764,7 @@ set(
   IsEutactic
   IsStronglySemiEutactic
   PERF_SerialPerfectComputation
+  PERF_DualPerfectComputation
   PERF_IsBoundedFace
 )
 foreach(target IN LISTS PERFECT_PROGRAMS)
